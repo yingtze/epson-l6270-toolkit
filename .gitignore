@@ -1,0 +1,43 @@
+# =============================================================================
+#  .gitignore — epson-l6270-toolkit
+# =============================================================================
+
+# ── Output & log files (jangan di-commit) ─────────────────────────────────────
+*.log
+*.csv
+.print_scheduler.log
+
+# ── File list sementara ───────────────────────────────────────────────────────
+filelist.txt
+daftar.txt
+*_list.txt
+
+# ── macOS system files ────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon
+
+# ── Editor & IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ── Temporary files ───────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+scratch/
+sandbox/
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.*
